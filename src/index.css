@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-arabic: "Cairo", sans-serif;
+  --radius-xl: 1rem; /* 16px */
+}
+
+@layer utilities {
+  .emerald-gradient {
+    background: linear-gradient(135deg, #064E3B 0%, #065F46 100%);
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* RTL Adjustments */
+  [dir="rtl"] .ml-auto { margin-right: auto; margin-left: 0; }
+  [dir="rtl"] .mr-auto { margin-left: auto; margin-right: 0; }
+  [dir="rtl"] .translate-x-full { transform: translateX(-100%); }
+}
+
+body {
+  @apply font-sans text-gray-900 bg-white;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  @apply font-display tracking-tight text-[#064E3B];
+}
+
+[dir="rtl"] body {
+  @apply font-arabic;
+}
+
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4 {
+  @apply font-arabic font-bold;
+}
+
+/* Force 16px rounding on major elements */
+.card, button, input, select {
+  @apply rounded-2xl;
+}

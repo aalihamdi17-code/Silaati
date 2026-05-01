@@ -1,0 +1,6 @@
+{
+  "name": "Silaati - B2B Ecosystem",
+  "description": "Digitalizing the Algerian wholesale supply chain by connecting Suppliers, Retailers, and Drivers with AI-powered insights and automation.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["AI Product Recommendations", "Fintech Credit Line", "Automated Returns Analysis"]
+}
